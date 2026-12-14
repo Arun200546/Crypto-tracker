@@ -68,7 +68,7 @@ CryptoTracker is a web application designed to help users explore cryptocurrency
 
 👩‍💻 Author
 
-Abinaya M.
+Arun Muthiah P
 
 Computer Science and Engineering Student
 Government College of Engineering, Srirangam, Trichy
